@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JobCheck | Recruitment scam screening</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6fb;color:#192344;font:15px/1.5 "Segoe UI",Arial,sans-serif}
+header{background:#172245;color:white}nav,main,footer{max-width:1120px;margin:auto;padding:0 24px}nav,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav{height:76px}strong{font-size:23px;letter-spacing:-.7px}svg{vertical-align:middle;margin-right:8px}small,p,footer{color:#59647d}small,footer{font-size:13px}nav small{color:#cbd6f6}h1{font-size:clamp(30px,4vw,44px);letter-spacing:-1.6px;margin:32px 0 0;line-height:1.16}p{margin:8px 0 20px}h2{font-size:21px;letter-spacing:-.5px;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:1.25fr 1fr;gap:22px;margin:24px 0}section,details{padding:26px;border:1px solid #dee2ef;border-radius:18px;background:white;box-shadow:0 4px 18px #15204b05}
+button,input,select,textarea{font:inherit;border:1px solid #cdd3e3;border-radius:9px;padding:10px 12px;color:inherit;background:white}input,textarea,select{display:block;width:100%;margin-top:6px;font-weight:400}textarea{resize:vertical;height:158px}label{display:block;font-weight:600;font-size:14px;margin:16px 0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}button,summary{cursor:pointer;font-weight:600}button:hover{filter:brightness(.94)}.primary{background:#4843ce;color:white;border:0;flex:1;padding:13px}.sample{font-size:13px;color:#4843ce;background:#f1f0ff;border:none;margin-right:6px}.hero{background:#eef2ff;border-radius:13px;padding:20px;margin:16px 0}#state{font-size:23px;font-weight:700;display:block;letter-spacing:-.6px}.alert{background:#fff0dd;color:#823908}.tag{font-size:11px;font-weight:bold;letter-spacing:1.5px}li{margin:8px 0}ul,ol{padding-left:20px}hr{border:none;border-top:1px solid #e1e4ef;margin:22px 0}#error{color:#a33220}table{border-collapse:collapse;width:100%;text-align:left;margin:14px 0}td,th{padding:10px;border-bottom:1px solid #e4e8f1;white-space:nowrap}footer{padding:24px}summary{font-size:17px}#score{margin:10px 0} @media(max-width:760px){.grid{grid-template-columns:1fr}main{padding:0 12px}section,details{padding:18px}nav small{font-size:11px}.pair{gap:6px}select{padding:9px 4px}}
+</style>
+<header><nav><strong><svg width="32" height="36" viewBox="0 0 32 36"><path fill="#9cafff" d="M16 1 30 6V17Q29 29 16 35Q3 29 2 17V6Z"/><path stroke="#172245" stroke-width="3" fill="none" d="m9 17 5 5 10-11"/></svg>JobCheck</strong><small>● &nbsp; Offline analysis</small></nav></header>
+<main><h1>Check a job offer for scams</h1><p>Paste an English job ad to review warning signs. Your text stays on this device.</p>
+<div class="grid"><section><h2>Job details</h2>
+<button class="sample" id="risk">Try a fee request</button><button class="sample" id="normal">Try a standard ad</button>
+<form id="form"><label>Job title (optional)<input id="title" maxlength="200" placeholder="e.g. Junior Data Analyst"></label>
+<label>Description and requirements<textarea id="ad" maxlength="40000" placeholder="Paste the job responsibilities, skills and recruitment instructions here. Leave out personal details."></textarea></label>
+<div class="pair"><label>Company logo<select id="logo"><option>Unknown</option><option>Present</option><option>Absent</option></select></label><label>Company profile<select id="profile"><option>Unknown</option><option>Present</option><option>Absent</option></select></label></div>
+<small id="mode"></small><div id="error" role="alert"></div><br>
+<div class="line"><button class="primary">Check offer &nbsp; →</button><button type="reset">Clear</button></div></form></section>
+<section id="result" aria-live="polite"><h2>Screening result</h2><div id="box" class="hero"><span class="tag">REVIEW STATUS</span><span id="state"></span><div id="score"></div><small id="note"></small></div>
+<b>Warning signs</b><ul id="flags"></ul><hr><b>How to verify the offer</b><ol><li>Look for the role on the employer’s official careers page.</li><li>Confirm the recruiter using contact details you find independently.</li><li>Keep payments, passwords and one-time codes private.</li></ol>
+<small>This tool cannot verify an employer. A missed warning is possible, especially with short messages or new scams.</small></section></div>
+<details><summary>Model comparison and test results</summary><div id="stats"></div></details></main>
+<footer>Detection of Fake Job Offers and Recruitment Scams · Krishna Natanil Adimani · 1323033</footer>
+<script src="model.js"></script><script src="app.js"></script></html>

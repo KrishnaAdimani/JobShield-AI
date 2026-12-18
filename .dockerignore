@@ -1,0 +1,10 @@
+*
+!requirements.txt
+!server.py
+!engine.py
+!extract.py
+!*.joblib
+!evaluation.json
+!migrations/
+!migrations/**
+**/__pycache__/
